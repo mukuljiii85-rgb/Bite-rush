@@ -181,4 +181,4 @@ function addReview(){let name=document.getElementById("reviewName").value.trim()
 function renderReviews(){let reviews=JSON.parse(localStorage.getItem("br_reviews")||"[]");if(reviews.length)document.getElementById("reviewList").innerHTML=reviews.map(r=>`<div class="review"><div class="stars">${"★".repeat(r.stars)}${"☆".repeat(5-r.stars)}</div><b>${r.name}</b><p class="muted">${r.body}</p></div>`).join("")}
 document.getElementById("year").textContent=new Date().getFullYear();renderFilters();renderMenu();renderCart();renderOrders();renderReviews();renderCustomerOrders();renderRewards();
 </script>
-</body></html>
+</body></html> <!-- BITE RUSH update -->
